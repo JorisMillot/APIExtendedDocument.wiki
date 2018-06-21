@@ -62,7 +62,7 @@ sudo composer update
 ````
 It will update the project's dependencies and should ask you informations on the database to connect the project to the database :
 
-![](./Pictures/apiInstall1.png)
+![](./img/apiInstall1.png)
 
 - Configure the Database: 
 
@@ -101,11 +101,11 @@ Open your navigator and run:
 
 You should have:
 
-![](./Pictures/DBtable.png)
+![](./img/DBtable.png)
 
 If you want to use another type of database instead of postgreSQL you will need to change the driver used by the project in the file /app/config/config.yml : 
 
-![](./Pictures/apiInstall2.png)
+![](./img/apiInstall2.png)
 
 Don't forget to install/enable the required driver.
 
