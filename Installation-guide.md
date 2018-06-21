@@ -1,8 +1,4 @@
-// instructions here
-
 ## Installation 
-
-//instructions here
 
 - Install Apache2
 
