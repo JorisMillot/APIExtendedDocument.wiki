@@ -189,9 +189,9 @@ public function editEntity($request, $controller)
 {
    $metadata = $controller->getManager()->getClassMetadata('ExtendedDocument\APIBundle\Entity\{Nom de l’entité}');
    foreach ($metadata->getFieldNames() as $key => $fieldName){
-      if($fieldName != 'id'){
+      if($fieldName != 'id' && $request->get($fieldName, null) != null){
          $methodSet = 'set'.ucfirst($fieldName); //contains the name of the method to call for each field
-         $this->$methodSet($request->get($fieldName,null));
+         $this->$methodSet($request->get($fieldName));
       }
    }
 }
