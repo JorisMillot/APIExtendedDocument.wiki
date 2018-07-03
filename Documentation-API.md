@@ -130,7 +130,7 @@ GET
 ``
 ## Parameters
 
-| dateType (optional) | String | Specify the type of date used to filter the documents. (&#39;refDate&#39; or &#39;publicationDate&#39; for example. |
+| dateType (optional) | String | Specify the type of date used to filter the documents. (&#39;refDate&#39; or &#39;publicationDate&#39; for example) |
 | --- | --- | --- |
 | refDate1 (optional) | Date | Lower reference date formatted as &#39;YYYY-MM-DD&#39;. |
 | refDate2 (optional) | Date | Upper reference date formatted as &#39;YYYY-MM-DD&#39;. |
@@ -145,7 +145,7 @@ GET
 
 | Type | Description |
 | --- | --- |
-| String | json string that contains information about all documents.If two date are provided, return the documents between them.If only one is provided, return the document with the same date as the one provided.If a date is provided, results are ordered by date. |
+| String | json string that contains information about all documents. If two date are provided, return the documents between them. If only the first date is provided, return all the documents with the same or a greater date. If only the second date is provided, return all the documents with the same or a lower date. |
 
 
 
