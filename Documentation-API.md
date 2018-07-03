@@ -1,4 +1,4 @@
-# addDocument :
+# addDocument - Add a document
 
 POST
 
@@ -229,24 +229,3 @@ Response (example):
     }
 ]
 ```
-# getDocumentsByRadius – Get information of documents by providing a radius
-
-GET
-
-``
-/getDocumentsByRadius/{x}/{y}/{radius}/{limit}
-``
-## Parameter
-
-| Field | Type | Description |
-| --- | --- | --- |
-| x | Double | Centre&#39;s x coordinate. |
-| y | Double | Centre&#39;s y coordinate. |
-| radius | Double | Radius of the circle containing the documents that will be returned. |
-| limit (Optional) | Integer | Can be set to specify the amount of documents we want to be returned. |
-
-## Success 200
-
-| Type | Description |
-| --- | --- |
-| String | json string that contains information about the documents.The documents are sorted from the nearest to the farthest from the specified point. |
