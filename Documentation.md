@@ -2,8 +2,9 @@
 
 POST
 
+``
 /addDocument
-
+``
 ## Parameter
 
 | Field | Type | Description |
@@ -39,8 +40,9 @@ POST
 
 POST
 
+``
 /editDocument/{id of the document}
-
+``
 ## Parameter
 
 | Field | Type | Description |
@@ -71,8 +73,9 @@ POST
 
 POST
 
+``
 /deleteDocument/{id of the document}
-
+``
 ## Parameter
 
 | Field | Type | Description |
@@ -90,8 +93,9 @@ POST
 
 GET
 
+``
 /getDocument/{id of the document}
-
+``
 ## Parameter
 
 | Field | Type | Description |
@@ -121,8 +125,9 @@ Response (example):
 
 GET
 
+``
 /getDocuments
-
+``
 ## Parameters
 
 | dateType (optional) | String | Specify the type of date used to filter the documents. (&#39;refDate&#39; or &#39;publicationDate&#39; for example. |
@@ -150,8 +155,9 @@ Response (example):
 
 GET
 
+``
 /getDocumentsByRadius/{x}/{y}/{radius}/{limit}
-
+``
 ## Parameter
 
 | Field | Type | Description |
